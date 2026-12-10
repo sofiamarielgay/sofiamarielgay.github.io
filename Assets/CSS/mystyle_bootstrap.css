@@ -297,18 +297,6 @@ button:focus-visible,
     color: #9c619e !important;
 }
 
-/* Active-link underline */
-.navbar .nav-link.active::after {
-    content: "";
-    position: absolute;
-    left: 10%;
-    bottom: -4px;
-    width: 80%;
-    height: 2px;
-    background-color: #ffd6ff;
-    border-radius: 999px;
-}
-
 /* Pill navigation */
 .nav-pills {
     --bs-nav-pills-border-radius: var(--site-radius);
@@ -330,7 +318,7 @@ button:focus-visible,
     --bs-dropdown-border-color: var(--site-border);
     --bs-dropdown-link-hover-bg: var(--site-surface-muted);
     --bs-dropdown-link-active-bg: var(--site-primary);
-    --bs-dropdown-link-active-color: #fff;
+    --bs-dropdown-link-active-color: #bc1fc2;
     --bs-dropdown-link-hover-color: var(--site-text);
 }
 
