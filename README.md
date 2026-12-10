@@ -1,1 +1,0 @@
-# sofiamarielgay.github.io
