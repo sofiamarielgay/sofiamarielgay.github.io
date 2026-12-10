@@ -295,6 +295,21 @@ button:focus-visible,
 /* Active page */
 .navbar .nav-link.active {
     color: #639e61 !important;
+
+        font-weight: 600;
+    position: relative;
+}
+
+/* Underline indicator */
+.navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0;
+    height: 2px;
+    background-color: #639e61;
+    border-radius: 2px;
 }
 
 /* Pill navigation */
