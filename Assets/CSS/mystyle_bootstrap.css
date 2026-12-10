@@ -277,7 +277,7 @@ button:focus-visible,
 .navbar[data-bs-theme="light"] {
     --bs-navbar-color: #9c619e;
     --bs-navbar-hover-color: #639e61;
-    --bs-navbar-active-color: #9c619e;
+    --bs-navbar-active-color: #639e61;
 }
 
 /* Navbar links */
