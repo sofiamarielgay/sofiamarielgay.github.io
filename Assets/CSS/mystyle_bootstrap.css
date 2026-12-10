@@ -294,7 +294,7 @@ button:focus-visible,
 
 /* Active page */
 .navbar .nav-link.active {
-    color: #9c619e !important;
+    color: #639e61 !important;
 }
 
 /* Pill navigation */
