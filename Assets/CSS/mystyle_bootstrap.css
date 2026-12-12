@@ -21,12 +21,12 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   /* Brand palette */
   --site-primary: #9c619e; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
   --site-primary-hover: #639e61; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #4b2b83; /* EDIT: pressed/selected primary button colour */
+  --site-primary-active: #61819e; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 156, 97, 158; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #639e61; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #639e61; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #334155; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 97, 158, 156; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-secondary-hover: #9c619e; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #61819e; /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 99, 158, 97; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
   --site-success: #198754; /* EDIT: success/confirmation status colour */
@@ -41,16 +41,16 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   /* Backgrounds and text */
   --site-body-bg: #ffffff; /* EDIT: overall page background */
   --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-surface-muted: #ffffff; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #9c619e; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #111827; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-text-muted: #b081b1; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #9c619e; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #9c619e; /* EDIT: cards, forms, tables and component borders */
+  --site-link:#639e61; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #9e7e61; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-font: "Sofia Sans", sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
   --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
@@ -106,12 +106,29 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    B. TYPOGRAPHY AND LINKS
    ======================================================================== */
 /* Body: applies site font, size, line spacing, text and page background; edit --site-* settings in Section A. */
+html {
+ height: 100%;
+}
 body {
-  font-family: var(--site-font);
-  font-size: var(--site-base-size);
-  line-height: var(--site-line-height);
-  color: var(--site-text);
-  background: var(--site-body-bg);
+ font-family: var(--site-font);
+ font-size: var(--site-base-size);
+ line-height: var(--site-line-height);
+ color: var(--site-text);
+ background: var(--site-body-bg);
+
+display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+ 
+main {
+    flex: 1;
+}
+
+
+#about {
+    flex: 1;
 }
 /* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here). */
 h1, h2, h3, h4, h5, h6,
@@ -300,17 +317,7 @@ button:focus-visible,
     position: relative;
 }
 
-/* Underline indicator */
-.navbar .nav-link.active::after {
-    content: "";
-    position: absolute;
-    left: 0.5rem;
-    right: 0.5rem;
-    bottom: 0;
-    height: 2px;
-    background-color: #639e61;
-    border-radius: 2px;
-}
+
 
 /* Pill navigation */
 .nav-pills {
@@ -417,11 +424,14 @@ button:focus-visible,
 .site-radius-lg { border-radius: var(--site-radius-lg); }
 /* Optional footer style: background, muted text and top border. */
 .site-footer {
-  background-color: var(--site-surface-muted);
-  color: var(--site-text-muted);
-  border-top: 1px solid var(--site-border);
+    background-color: var(--site-surface-muted);
+    color: var(--site-text-muted);
+    border-top: 1px solid var(--site-border);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.75rem;
+    MArgin-top: auto;
 }
-
 /* ========================================================================
    J. ACCESSIBILITY AND MOTION
    ======================================================================== */
@@ -433,4 +443,36 @@ button:focus-visible,
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+/* ========================================================================
+   K. IMAGES, VISUAL ELEMENTS, ALIGNMENT
+   ======================================================================== */
+.school-logo {
+    max-width: 100px;
+    width: 100%;
+    height: auto;
+}#education {
+    border-bottom: 2px solid #9c619e;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+#education {
+    text-align: center;
+}
+
+#education .school-logo {
+    max-width: 100px;
+}
+
+
+#skills {
+    text-align: center;
+
+    #experience {
+    text-align: center;
+}
+
+    #experience-2 {
+    text-align: center;
 }
