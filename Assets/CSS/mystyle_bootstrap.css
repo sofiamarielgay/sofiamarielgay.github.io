@@ -447,32 +447,105 @@ button:focus-visible,
 /* ========================================================================
    K. IMAGES, VISUAL ELEMENTS, ALIGNMENT
    ======================================================================== */
-.school-logo {
-    max-width: 100px;
-    width: 100%;
-    height: auto;
-}#education {
+#education {
     border-bottom: 2px solid #9c619e;
     padding-bottom: 20px;
     margin-bottom: 30px;
 }
 
-#education {
-    text-align: center;
+.education-entry {
+ display: flex;
+ align-items: flex-start;
+ justify-content: center;
+ gap: 30px;
+ max-width: 850px;
+ margin: 0 auto 30px;
 }
 
 #education .school-logo {
-    max-width: 100px;
+ width: 200px;
+ height: auto;
+ flex-shrink: 0;
+ object-fit: contain;
 }
 
+#education .school-logo[src*="McGill"] {
+    transform: translateY(-40px);
+}
+
+.education-text {
+ flex: 1;
+ text-align: left;
+}
+
+.education-text h3 {
+ margin-top: 0;
+}
+
+@media (max-width: 576px) {
+ .education-entry {
+  flex-direction: column;
+  align-items: center;
+ }
+ .education-text {
+  width: 100%;
+ }
+}
 
 #skills {
-    text-align: center;
-
-    #experience {
-    text-align: center;
+ text-align: center;
 }
 
-    #experience-2 {
-    text-align: center;
+#experience {
+ text-align: center;
+}
+
+#experience-2 {
+ text-align: center;
+}
+
+#skills .row {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#skills .col {
+    text-align: left;
+    padding: 0 25px;
+}
+
+.project-entry {
+ display: flex;
+ align-items: flex-start;
+ justify-content: center;
+ gap: 30px;
+ max-width: 950px;
+ margin: 0 auto 30px;
+}
+
+#projects .projectimg {
+ width: 300px;
+ height: auto;
+ flex-shrink: 0;
+ object-fit: contain;
+}
+
+.project-text {
+ flex: 1;
+ text-align: left;
+}
+
+.project-text h3 {
+ margin-top: 0;
+}
+
+#carouselExampleDark {
+    width: 500px;
+    flex-shrink: 0;
+}
+
+#carouselExampleDark img {
+    width: 100%;
+    height: auto;
 }
