@@ -172,7 +172,7 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--site-heading);
 }
 
-}
+
 h1, .h1 { font-size: var(--site-h1-size); }
 h2, .h2 { font-size: var(--site-h2-size); }
 h3, .h3 { font-size: var(--site-h3-size); }
@@ -325,6 +325,32 @@ button:focus-visible,
 .form-range::-moz-range-thumb { background-color: var(--site-primary); }
 .form-range:focus::-webkit-slider-thumb { box-shadow: 0 0 0 0.25rem var(--site-focus-ring); }
 .form-label { font-weight: 600; }
+
+/* Contact form confirmation message */
+
+#formMessage {
+    font-family: var(--site-font);
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+    color: var(--site-primary);
+}
+
+/* Success message */
+#formMessage.success {
+    color: var(--site-secondary);
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: var(--site-primary);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+}
+
+/* Error message */
+#formMessage.error {
+    color: var(--site-danger);
+}
 
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
@@ -595,18 +621,88 @@ button:focus-visible,
     padding: 0 25px;
 }
 
-.project-entry {
+#projects .project-entry {
     display: flex;
     align-items: flex-start;
-    justify-content: center;
-    gap: 30px;
-    max-width: 950px;
+    gap: 40px;
+    max-width: 1100px;
+    width: 100%;
     margin: 0 auto 30px;
 }
 
-#projects .project-entry + .project-entry {
-    margin-top: 50px;
+.database-projects {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    width: 100%;
+    margin: 0 auto 30px;
 }
+
+.database-project {
+    flex: 1;
+    min-width: 0;
+}
+
+.database-project .project-entry {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+#projects .database-project .projectimg {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+.database-project .project-text {
+    width: 100%;
+}
+
+.database-project #carouselExampleDark {
+    width: 100%;
+    max-width: 500px;
+}
+
+#projects .writing-project {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    max-width: 950px;
+    width: 100%;
+    margin: -30px auto 80px;
+    padding-left: 275px;
+}
+
+@media (max-width: 768px) {
+    #projects .writing-project {
+        flex-direction: column;
+        margin-top: -20px;
+        padding-top: 0;
+        padding-left: 0;
+    }
+
+    .database-projects {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .database-project {
+        width: 100%;
+    }
+}
+
+    .writing-project {
+        flex-direction: column;
+            margin-top: 0;
+    padding-top: 0;
+}
+    
 
 #projects .projectimg {
  width: 300px;
@@ -615,9 +711,9 @@ button:focus-visible,
  object-fit: contain;
 }
 
-.project-text {
- flex: 1;
- text-align: left;
+#projects .project-text {
+    flex: 1;
+    min-width: 0;
 }
 
 .project-text h3 {
