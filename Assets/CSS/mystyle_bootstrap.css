@@ -55,12 +55,17 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
+  --site-h1-weight: 700;
   --site-h2-size: clamp(1.75rem, 3vw, 2.5rem); /* EDIT: H2 heading size, responsive via clamp() */
+  --site-h2-weight: 600;
   --site-h3-size: clamp(1.4rem, 2.5vw, 2rem); /* EDIT: H3 heading size, responsive via clamp() */
+  --site-h3-weight: 400;
   --site-h4-size: 1.5rem; /* EDIT: H4 heading size */
+  --site-h4-weight: 400; 
   --site-h5-size: 1.25rem; /* EDIT: H5 heading size */
+  --site-h5-weight: 400;
   --site-h6-size: 1rem; /* EDIT: H6 heading size */
-  --site-heading-weight: 700; /* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
+  --site-h6-weight: 400;/* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
 
   /* Layout and surfaces */
   --site-radius: 0.5rem; /* EDIT: rounded corners on buttons, form fields, dropdowns and accordions */
@@ -131,12 +136,42 @@ main {
     flex: 1;
 }
 /* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here). */
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
-  font-family: var(--site-heading-font);
-  font-weight: var(--site-heading-weight);
-  color: var(--site-heading);
-  line-height: 1.2;
+h1 {
+    font-size: var(--site-h1-size);
+    font-weight: var(--site-h1-weight);
+}
+
+h2 {
+    font-size: var(--site-h2-size);
+    font-weight: var(--site-h2-weight);
+}
+
+h3 {
+    font-size: var(--site-h3-size);
+    font-weight: var(--site-h3-weight);
+}
+
+h4 {
+    font-size: var(--site-h4-size);
+    font-weight: var(--site-h4-weight);
+}
+
+h5 {
+    font-size: var(--site-h5-size);
+    font-weight: var(--site-h5-weight);
+}
+
+h6 {
+    font-size: var(--site-h6-size);
+    font-weight: var(--site-h6-weight);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--site-heading-font);
+    line-height: 1.2;
+    color: var(--site-heading);
+}
+
 }
 h1, .h1 { font-size: var(--site-h1-size); }
 h2, .h2 { font-size: var(--site-h2-size); }
@@ -147,7 +182,13 @@ h6, .h6 { font-size: var(--site-h6-size); }
 small, .small { font-size: 0.875em; }
 .text-muted { color: var(--site-text-muted) !important; }
 a { color: var(--site-link); }
-a:hover { color: var(--site-link-hover); }
+a:hover { color: var(--site-link-hover); 
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: var(--site-primary);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+}
 /* Keyboard focus outline for links and buttons: uses primary brand colour; EDIT HERE for outline thickness/offset. */
 a:focus-visible,
 button:focus-visible,
@@ -181,21 +222,35 @@ button:focus-visible,
   --bs-btn-font-weight: 600;
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
+
 .btn-primary {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: var(--site-primary);
-  --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: var(--site-primary-hover);
-  --bs-btn-hover-border-color: var(--site-primary-hover);
-  --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: var(--site-primary-active);
-  --bs-btn-active-border-color: var(--site-primary-active);
-  --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: var(--site-primary);
-  --bs-btn-disabled-border-color: var(--site-primary);
+    --bs-btn-color: var(--site-secondary);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: transparent;
+
+    --bs-btn-hover-color:var(--site-secondary);
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-border-color: transparent;
+    --bs-btn-active-color:var(--site-secondary);
+    --bs-btn-active-bg: transparent;
+    --bs-btn-active-border-color: transparent;
+
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: transparent;
+
+    --bs-btn-focus-shadow-rgb: 0, 0, 0;
+    border: none;
+    box-shadow: none;
 }
+    .btn-primary:hover {
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: var(--site-primary);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+
+
+  }
 /* Outlined primary button: outlines, hover fill, active and disabled states; uses brand values. EDIT HERE: #fff label contrast. */
 .btn-outline-primary {
   --bs-btn-color: var(--site-primary);
@@ -213,12 +268,12 @@ button:focus-visible,
 }
 /* Filled secondary button: background/borders and interactive states; uses Section A. EDIT HERE: #fff label contrast. */
 .btn-secondary {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: var(--site-secondary);
+  --bs-btn-color: var(--site-secondary);
+  --bs-btn-bg: transparent;
   --bs-btn-border-color: var(--site-secondary);
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: var(--site-secondary-hover);
-  --bs-btn-hover-border-color: var(--site-secondary-hover);
+  --bs-btn-hover-bg: var(--site-secondary);
+  --bs-btn-hover-border-color: var(--site-secondary);
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: var(--site-secondary-active);
   --bs-btn-active-border-color: var(--site-secondary-active);
@@ -312,6 +367,11 @@ button:focus-visible,
 /* Active page */
 .navbar .nav-link.active {
     color: #639e61 !important;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: var(--site-primary);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
 
         font-weight: 600;
     position: relative;
@@ -447,6 +507,26 @@ button:focus-visible,
 /* ========================================================================
    K. IMAGES, VISUAL ELEMENTS, ALIGNMENT
    ======================================================================== */
+
+.image-box {
+  mask: 
+    radial-gradient(17.16px at 50% calc(100% + 4.5px),#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
+    radial-gradient(17.16px at 50% -4.5px,#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
+    color: var(--site-primary);
+  }
+  .mask { 
+    radial-gradient(17.16px at 50% calc(100% + 4.5px),#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
+    radial-gradient(17.16px at 50% -4.5px,#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
+}
+
+.about-heading {
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: var(--site-primary);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
+}
+
 #education {
     border-bottom: 2px solid #9c619e;
     padding-bottom: 20px;
@@ -516,12 +596,16 @@ button:focus-visible,
 }
 
 .project-entry {
- display: flex;
- align-items: flex-start;
- justify-content: center;
- gap: 30px;
- max-width: 950px;
- margin: 0 auto 30px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    max-width: 950px;
+    margin: 0 auto 30px;
+}
+
+#projects .project-entry + .project-entry {
+    margin-top: 50px;
 }
 
 #projects .projectimg {
@@ -539,6 +623,7 @@ button:focus-visible,
 .project-text h3 {
  margin-top: 0;
 }
+
 
 #carouselExampleDark {
     width: 500px;
