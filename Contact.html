@@ -93,55 +93,48 @@
   </section>
 
 <script>
-document.getElementById("contactForm").addEventListener("submit", async function(event) {
+const form = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
+const submitButton = form.querySelector('button[type="submit"]');
+
+form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
-    const form = this;
-    const message = document.getElementById("formMessage");
-    const button = form.querySelector('button[type="submit"]');
+    formMessage.textContent = "Sending...";
+    submitButton.disabled = true;
 
-    message.textContent = "Sending...";
-    message.className = "mt-3";
-    button.disabled = true;
+    try {
+        const formData = new FormData(form);
+        const formValues = Object.fromEntries(formData.entries());
 
-try {
-  const response = await fetch(form.action, {
-    method: "POST",
-    body: new FormData(form),
-    headers: { Accept: "application/json" },
-    signal: AbortSignal.timeout(15000)
-  });
+        const response = await fetch(form.action, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+            },
+            body: JSON.stringify(formValues)
+        });
 
-  const raw = await response.text();
-  console.log("Status:", response.status);
-  console.log("Response:", raw);
+        const data = await response.json();
 
-  if (!response.ok) throw new Error(raw || `HTTP ${response.status}`);
+        console.log("Status:", response.status);
+        console.log("Response:", data);
 
-  let data;
-  try {
-    data = JSON.parse(raw);
-  } catch {
-    throw new Error("The response was not JSON. Check the console.");
-  }
+        if (String(data.success) !== "true") {
+            throw new Error(data.message || "Submission failed.");
+        }
 
-  console.log("Parsed response:", data);
+        formMessage.textContent = "Your message was sent successfully!";
+        form.reset();
 
-  if (data.success === true || data.success === "true") {
-    message.textContent = "Form sent successfully!";
-    message.className = "mt-3 success";
-    form.reset();
-  } else {
-    throw new Error(data.message || JSON.stringify(data));
-  }
-} catch (error) {
-  console.error("Form error:", error);
-  message.textContent = "Something went wrong. Check the browser console.";
-  message.className = "mt-3 error";
-} finally {
-  button.disabled = false;
-}
-
+    } catch (error) {
+        console.error("Form error:", error);
+        formMessage.textContent =
+            "Sorry, your message could not be sent. Please try again.";
+    } finally {
+        submitButton.disabled = false;
+    }
 });
 </script>
 
