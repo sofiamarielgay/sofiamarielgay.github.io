@@ -851,12 +851,13 @@ button:focus-visible,
   pointer-events: none;
 }
 
-/* MOBILE STYLES */
+/* ===================================
+   L. RESPONSIVE DESIGN FOR MOBILE
+   =================================== */
+
 @media (max-width: 768px) {
 
-}
-@media (max-width: 768px) {
-
+  /* Project layout */
   #projects .project-entry {
     display: flex;
     flex-direction: column;
@@ -864,27 +865,65 @@ button:focus-visible,
     width: 100%;
     max-width: 100%;
     gap: 20px;
-    padding: 0 15px;
+    padding: 0;
+    margin-bottom: 30px;
   }
 
+  /* Spacing between projects */
+  #projects .project-entry + .project-entry {
+    margin-top: 0;
+  }
+
+  /* Project text */
   #projects .project-text {
-    width: 100%;
-    max-width: none;
-    min-width: 0;
     flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     text-align: left;
   }
 
+  /* Project headings */
+  #projects h2 {
+    font-size: 1.6rem;
+  }
+
+  #projects h3 {
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+
+  /* Project images */
   #projects .projectimg {
     width: 100%;
     max-width: 300px;
     height: auto;
+    flex-shrink: 1;
+    margin-left: auto;
+    margin-right: auto;
   }
 
-  #projects .carousel {
+  /* Carousel */
+  #carouselExampleDark {
     width: 100%;
     max-width: 350px;
+    flex-shrink: 1;
     margin: 0 auto;
+  }
+
+  #carouselExampleDark img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Consistent image-first layout */
+  #projects .project-entry > .project-text {
+    order: 2;
+  }
+
+  #projects .project-entry > .projectimg,
+  #projects .project-entry > .carousel {
+    order: 1;
   }
 
 }
