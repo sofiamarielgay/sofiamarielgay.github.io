@@ -147,10 +147,11 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --bs-body-line-height: var(--site-line-height);
   --bs-link-color: var(--site-link);
   --bs-link-hover-color: var(--site-link-hover);
-  --bs-link-color-rgb: var(--site-primary-rgb);
-  --bs-link-hover-color-rgb: var(--site-primary-rgb);
+  --bs-link-color-rgb: 99, 158, 97;
+  --bs-link-hover-color-rgb: 158, 126, 97;
   /* EDIT HERE if hover colour differs from primary: use matching RGB triplet */
   --bs-focus-ring-color: var(--site-focus-ring);
+
 }
 
 /* ========================================================================
@@ -225,7 +226,7 @@ h6 {
   color: var(--site-heading);
 }
 
-}
+
 
 h1,
 .h1 {
@@ -489,12 +490,12 @@ button:focus-visible,
    ======================================================================== */
 
 .navbar {
-  --bs-navbar-brand-color: #ffffff;
-  --bs-navbar-color: #ffffff;
-  --bs-navbar-hover-color: #f8d7ff;
-  --bs-navbar-active-color: #ffd6ff;
+  --bs-navbar-brand-color: var(--site-primary);
+  --bs-navbar-color: var(--site-primary);
+  --bs-navbar-hover-color: var(--site-secondary);
+  --bs-navbar-active-color: var(--site-secondary);
 
-  border-bottom: 0.5px solid #9c619e;
+  border-bottom: 0.5px solid var(--site-primary);
 }
 
 .navbar-brand {
@@ -558,7 +559,7 @@ button:focus-visible,
   --bs-dropdown-border-color: var(--site-border);
   --bs-dropdown-link-hover-bg: var(--site-surface-muted);
   --bs-dropdown-link-active-bg: var(--site-primary);
-  --bs-dropdown-link-active-color: #bc1fc2;
+  --bs-dropdown-link-active-color: #ffffff;
   --bs-dropdown-link-hover-color: var(--site-text);
 }
 
@@ -681,7 +682,7 @@ button:focus-visible,
   text-align: center;
   padding: 1rem 0;
   font-size: 0.75rem;
-  MArgin-top: auto;
+  margin-top: auto;
 }
 
 /* ========================================================================
@@ -703,18 +704,6 @@ button:focus-visible,
 /* ========================================================================
    K. IMAGES AND VISUAL ELEMENTS
    ======================================================================== */
-
-.image-box {
-  mask:
-    radial-gradient(17.16px at 50% calc(100% + 4.5px), #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
-    radial-gradient(17.16px at 50% -4.5px, #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
-  color: var(--site-primary);
-}
-
-.mask {
-  radial-gradient(17.16px at 50% calc(100% + 4.5px), #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
-  radial-gradient(17.16px at 50% -4.5px, #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
-}
 
 .about-heading {
   text-decoration: underline;
@@ -753,15 +742,14 @@ button:focus-visible,
 .education-text {
   flex: 1;
   text-align: left;
+  width: 100%;
 }
 
 .education-text h2 {
   margin-top: 0;
 }
 
-.education-text {
-  width: 100%;
-}
+
 
 #skills {
   text-align: center;
@@ -824,6 +812,29 @@ button:focus-visible,
 #carouselExampleDark img {
   width: 100%;
   height: auto;
+}
+
+#contact .row {
+  flex-direction: row;
+  align-items: center;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#contact textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+#contact button[type="submit"] {
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+#formMessage {
+  width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 /* WAVY BORDERS */
@@ -956,10 +967,10 @@ button:focus-visible,
     width: 100% !important;
     max-width: 280px;
     height: auto;
-    margin: 0 auto
+    margin: 0 auto;
   }
 
-  #about.row>.col:has(.wavy-image) {
+  #about .row>.col:has(.wavy-image) {
     order: 1;
   }
 
@@ -970,89 +981,93 @@ button:focus-visible,
 
   /* EDUCATION & SKILLS */
 
-#education .education-entry {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  max-width: 100%;
-  gap: 20px;
-  padding: 0 15px;
-  margin-bottom: 30px;
-}
+  #education .education-entry {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    gap: 20px;
+    padding: 0 15px;
+    margin-bottom: 30px;
+  }
 
-#education .school-logo {
-  display: block;
-  width: auto;
-  max-width: 180px;
-  height: auto;
-  margin: 0 auto;
-  transform: none;
-}
+  #education .school-logo {
+    display: block;
+    width: auto;
+    max-width: 180px;
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+  }
 
-#education .education-text {
-  flex: none;
-  width: 100%;
-  max-width: 100%;
-  min-width: 0;
-  text-align: left;
-}
+  #education .school-logo[src*="Mcgill"] {
+    transform: none;
+  }
 
-#education h1 {
-  font-size: 2rem;
-}
+  #education .education-text {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    text-align: left;
+  }
 
-#education h3 {
-  font-size: 1.4rem;
-  line-height: 1.4;
-}
+  #education h1 {
+    font-size: 2rem;
+  }
 
-#education ul {
-  padding-left: 20px;
-  text-align: left;
-}
+  #education h3 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
 
-#education .education-entry + .education-entry {
-  margin-top: 20px;
-}
+  #education ul {
+    padding-left: 20px;
+    text-align: left;
+  }
 
-#skills .row {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  width: 100%;
-  margin-left: 0;
-  margin-right: 0;
-}
+  #education .education-entry+.education-entry {
+    margin-top: 20px;
+  }
 
-#skills .col {
-  flex: none;
-  width: 100%;
-  max-width: 100%;
-  padding: 0 20px;
-  margin-bottom: 25px;
-}
+  #skills .row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
 
-#skills #skills-heading {
-  font-size: 2rem;
-  margin-bottom: 30px !important;
-}
+  #skills .col {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 20px;
+    margin-bottom: 25px;
+  }
 
-#skills .col h3 {
-  font-size: 1.4rem;
-  line-height: 1.4;
-  overflow-wrap: break-word;
-}
+  #skills #skills-heading {
+    font-size: 2rem;
+    margin-bottom: 30px !important;
+  }
 
-#skills ul {
-  padding-left: 20px;
-  margin-bottom: 15px;
-}
+  #skills .col h3 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
 
-#skills li {
-  font-size: 1rem;
-  line-height: 1.6;
-}
+  #skills ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+  }
+
+  #skills li {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
 
   /* PROJECTS */
   #projects .project-entry {
@@ -1117,83 +1132,62 @@ button:focus-visible,
     order: 1;
   }
 
-}
 
-#contact .row {
-    flex-direction: row;
-    align-items: center;
-    margin-left: 0;
-    margin-right: 0;
-}
+  /* CONTACT PAGE */
 
-/* CONTACT PAGE */
-
-#contact .row {
+  #contact .row {
     flex-direction: column;
     align-items: center;
     margin-left: 0;
     margin-right: 0;
-}
+  }
 
-#contact .col-md-5,
-#contact .col-md-7 {
+  #contact .col-md-5,
+  #contact .col-md-7 {
     flex: none;
     width: 100%;
     max-width: 100%;
     padding: 0 10px;
-}
+  }
 
-#contact .wavy-image {
+  #contact .wavy-image {
     display: block;
     width: fit-content;
     max-width: 100%;
     margin: 15px auto 25px;
-}
+  }
 
-#contact .wavy-image img {
+  #contact .wavy-image img {
     display: block;
     width: 100% !important;
     max-width: 250px;
     height: auto;
     margin: 0 auto;
-}
+  }
 
-#contact h1 {
+  #contact h1 {
     font-size: 1.6rem;
     margin-bottom: 25px;
     text-align: center;
-}
+  }
 
-#contact form {
+  #contact form {
     width: 100%;
     max-width: 100%;
     margin: 0 auto;
-}
+  }
 
-#contact .form-label {
+  #contact .form-label {
     display: block;
     text-align: left;
     margin-bottom: 5px;
-}
+  }
 
-#contact .form-control {
+  #contact .form-control {
     width: 100%;
     max-width: 100%;
     font-size: 1rem;
-}
+  }
 
-#contact textarea {
-    min-height: 150px;
-    resize: vertical;
-}
 
-#contact button[type="submit"] {
-    max-width: 100%;
-    margin-top: 10px;
-}
-
-#formMessage {
-    width: 100%;
-    text-align: center;
-    overflow-wrap: anywhere;
 }
