@@ -759,9 +759,9 @@ button:focus-visible,
   margin-top: 0;
 }
 
-  .education-text {
-    width: 100%;
-  }
+.education-text {
+  width: 100%;
+}
 
 #skills {
   text-align: center;
@@ -857,7 +857,18 @@ button:focus-visible,
 
 @media (max-width: 768px) {
 
-  /* Project layout */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* INDEX PAGE */
+
+
+  /* EDUCATION & SKILLS */
+
+
+  /* PROJECTS */
   #projects .project-entry {
     display: flex;
     flex-direction: column;
@@ -870,7 +881,7 @@ button:focus-visible,
   }
 
   /* Spacing between projects */
-  #projects .project-entry + .project-entry {
+  #projects .project-entry+.project-entry {
     margin-top: 0;
   }
 
@@ -917,13 +928,15 @@ button:focus-visible,
   }
 
   /* Consistent image-first layout */
-  #projects .project-entry > .project-text {
+  #projects .project-entry>.project-text {
     order: 2;
   }
 
-  #projects .project-entry > .projectimg,
-  #projects .project-entry > .carousel {
+  #projects .project-entry>.projectimg,
+  #projects .project-entry>.carousel {
     order: 1;
   }
 
 }
+
+/* CONTACT PAGE */
