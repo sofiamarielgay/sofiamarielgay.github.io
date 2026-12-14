@@ -391,6 +391,11 @@ button:focus-visible,
 
 }
 
+.btn-primary:disabled {
+  text-decoration: none;
+
+}
+
 /* Outlined primary button: outlines, hover fill, active and disabled states; uses brand values. EDIT HERE: #fff label contrast. */
 .btn-outline-primary {
   --bs-btn-color: var(--site-primary);
