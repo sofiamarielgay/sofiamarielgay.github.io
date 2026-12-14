@@ -1119,73 +1119,81 @@ button:focus-visible,
 
 }
 
+#contact .row {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 0;
+    margin-right: 0;
+}
+
 /* CONTACT PAGE */
 
 #contact .row {
-  flex-direction: column;
-  align-items: center;
-  margin-left: 0;
-  margin-right: 0;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    margin-right: 0;
 }
 
-#contact .col {
-  flex: none;
-  width: 100%;
-  max-width: 100%;
-  padding: 0 10px;
+#contact .col-md-5,
+#contact .col-md-7 {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
 }
 
 #contact .wavy-image {
-  display: block;
-  width: fit-content;
-  max-width: 100%;
-  margin: 15px auto 25px;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 15px auto 25px;
 }
 
 #contact .wavy-image img {
-  display: block;
-  width: 100% !important;
-  max-width: 250px;
-  height: auto;
-  margin: 0 auto;
+    display: block;
+    width: 100% !important;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
 }
 
-#contact h1,
-#contact #contact-headings {
-  font-size: 1.6rem;
-  margin-bottom: 25px;
+#contact h1 {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    text-align: center;
 }
 
 #contact form {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
 }
 
 #contact .form-label {
-  display: block;
-  text-align: left;
-  margin-bottom: 5px;
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
 }
 
 #contact .form-control {
-  width: 100%;
-  max-width: 100%;
-  font-size: 1rem;
+    width: 100%;
+    max-width: 100%;
+    font-size: 1rem;
 }
 
 #contact textarea {
-  min-height: 150px;
-  resize: vertical;
+    min-height: 150px;
+    resize: vertical;
 }
 
 #contact button[type="submit"] {
-  max-width: 100%;
-  margin-top: 10px;
+    max-width: 100%;
+    margin-top: 10px;
 }
 
 #formMessage {
-  width: 100%;
-  text-align: center;
-  overflow-wrap: anywhere;
+    width: 100%;
+    text-align: center;
+    overflow-wrap: anywhere;
 }
