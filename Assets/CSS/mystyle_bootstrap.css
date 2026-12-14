@@ -746,7 +746,7 @@ button:focus-visible,
   object-fit: contain;
 }
 
-#education .school-logo[src*="McGill"] {
+#education .school-logo[src*="Mcgill"] {
   transform: translateY(-40px);
 }
 
@@ -755,7 +755,7 @@ button:focus-visible,
   text-align: left;
 }
 
-.education-text h3 {
+.education-text h2 {
   margin-top: 0;
 }
 
@@ -864,9 +864,195 @@ button:focus-visible,
 
   /* INDEX PAGE */
 
+  #content .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #content .col {
+    width: 100%;
+    max-width: 100%;
+    flex: none;
+    margin: 0 !important;
+    padding: 0 10px;
+  }
+
+  #content h1 {
+    font-size: 2rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  #content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #content .wavy-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 25px auto;
+  }
+
+  #content .wavy-image img {
+    display: block;
+    width: 100% !important;
+    max-width: 280px;
+    height: auto;
+  }
+
+  /* ABOUT */
+
+  #about .row {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  #about .col {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  #about h1 {
+    font-size: 2rem;
+    margin-top: 15px;
+  }
+
+  #about h2 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+
+  #about h4 {
+    font-size: 1.2rem;
+  }
+
+  #about p {
+    width: 100%;
+    max-width: 100%;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  #about .wavy-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 20px auto;
+  }
+
+  #about .wavy-image img {
+    display: block;
+    width: 100% !important;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto
+  }
+
+  #about.row>.col:has(.wavy-image) {
+    order: 1;
+  }
+
+  #about .row>.col:not(:has(.wavy-image)) {
+    order: 2;
+  }
+
 
   /* EDUCATION & SKILLS */
 
+#education .education-entry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  gap: 20px;
+  padding: 0 15px;
+  margin-bottom: 30px;
+}
+
+#education .school-logo {
+  display: block;
+  width: auto;
+  max-width: 180px;
+  height: auto;
+  margin: 0 auto;
+  transform: none;
+}
+
+#education .education-text {
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  text-align: left;
+}
+
+#education h1 {
+  font-size: 2rem;
+}
+
+#education h3 {
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+#education ul {
+  padding-left: 20px;
+  text-align: left;
+}
+
+#education .education-entry + .education-entry {
+  margin-top: 20px;
+}
+
+#skills .row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#skills .col {
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+#skills #skills-heading {
+  font-size: 2rem;
+  margin-bottom: 30px !important;
+}
+
+#skills .col h3 {
+  font-size: 1.4rem;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+#skills ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+#skills li {
+  font-size: 1rem;
+  line-height: 1.6;
+}
 
   /* PROJECTS */
   #projects .project-entry {
@@ -880,12 +1066,10 @@ button:focus-visible,
     margin-bottom: 30px;
   }
 
-  /* Spacing between projects */
   #projects .project-entry+.project-entry {
     margin-top: 0;
   }
 
-  /* Project text */
   #projects .project-text {
     flex: none;
     width: 100%;
@@ -894,7 +1078,6 @@ button:focus-visible,
     text-align: left;
   }
 
-  /* Project headings */
   #projects h2 {
     font-size: 1.6rem;
   }
@@ -904,7 +1087,6 @@ button:focus-visible,
     line-height: 1.4;
   }
 
-  /* Project images */
   #projects .projectimg {
     width: 100%;
     max-width: 300px;
@@ -914,7 +1096,6 @@ button:focus-visible,
     margin-right: auto;
   }
 
-  /* Carousel */
   #carouselExampleDark {
     width: 100%;
     max-width: 350px;
@@ -927,7 +1108,6 @@ button:focus-visible,
     height: auto;
   }
 
-  /* Consistent image-first layout */
   #projects .project-entry>.project-text {
     order: 2;
   }
@@ -940,3 +1120,72 @@ button:focus-visible,
 }
 
 /* CONTACT PAGE */
+
+#contact .row {
+  flex-direction: column;
+  align-items: center;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#contact .col {
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 10px;
+}
+
+#contact .wavy-image {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 15px auto 25px;
+}
+
+#contact .wavy-image img {
+  display: block;
+  width: 100% !important;
+  max-width: 250px;
+  height: auto;
+  margin: 0 auto;
+}
+
+#contact h1,
+#contact #contact-headings {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+}
+
+#contact form {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+#contact .form-label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+#contact .form-control {
+  width: 100%;
+  max-width: 100%;
+  font-size: 1rem;
+}
+
+#contact textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+#contact button[type="submit"] {
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+#formMessage {
+  width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
