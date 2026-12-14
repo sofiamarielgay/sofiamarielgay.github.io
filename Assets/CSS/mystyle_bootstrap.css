@@ -17,65 +17,109 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    Brand values live here; each variable explains which site elements it affects.
    RGB channels are comma-separated and must match the corresponding hex colour.
    ======================================================================== */
-:root{
+:root {
   /* Brand palette */
-  --site-primary: #9c619e; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #639e61; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #61819e; /* EDIT: pressed/selected primary button colour */
-  --site-primary-rgb: 156, 97, 158; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #639e61; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #9c619e; /* EDIT: hover state for secondary buttons and links */
-  --site-secondary-active: #61819e; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 99, 158, 97; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-primary: #9c619e;
+  /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #639e61;
+  /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #61819e;
+  /* EDIT: pressed/selected primary button colour */
+  --site-primary-rgb: 156, 97, 158;
+  /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
+  --site-secondary: #639e61;
+  /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #9c619e;
+  /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-active: #61819e;
+  /* EDIT: pressed/selected secondary buttons */
+  --site-secondary-rgb: 99, 158, 97;
+  /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors — adjust to match your brand */
-  --site-success: #198754; /* EDIT: success/confirmation status colour */
-  --site-success-rgb: 25, 135, 84; /* EDIT: RGB channels matching success colour */
-  --site-info: #0dcaf0; /* EDIT: information status colour */
-  --site-info-rgb: 13, 202, 240; /* EDIT: RGB channels matching information colour */
-  --site-warning: #ffc107; /* EDIT: caution/warning status colour; check text contrast */
-  --site-warning-rgb: 255, 193, 7; /* EDIT: RGB channels matching warning colour */
-  --site-danger: #dc3545; /* EDIT: error/destructive-action status colour */
-  --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
+  --site-success: #198754;
+  /* EDIT: success/confirmation status colour */
+  --site-success-rgb: 25, 135, 84;
+  /* EDIT: RGB channels matching success colour */
+  --site-info: #0dcaf0;
+  /* EDIT: information status colour */
+  --site-info-rgb: 13, 202, 240;
+  /* EDIT: RGB channels matching information colour */
+  --site-warning: #ffc107;
+  /* EDIT: caution/warning status colour; check text contrast */
+  --site-warning-rgb: 255, 193, 7;
+  /* EDIT: RGB channels matching warning colour */
+  --site-danger: #dc3545;
+  /* EDIT: error/destructive-action status colour */
+  --site-danger-rgb: 220, 53, 69;
+  /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #ffffff; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #ffffff; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #9c619e; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #b081b1; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #9c619e; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #9c619e; /* EDIT: cards, forms, tables and component borders */
-  --site-link:#639e61; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #9e7e61; /* EDIT: hyperlinks on mouse hover */
+  --site-body-bg: #ffffff;
+  /* EDIT: overall page background */
+  --site-surface: #ffffff;
+  /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #ffffff;
+  /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #9c619e;
+  /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #b081b1;
+  /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #9c619e;
+  /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #9c619e;
+  /* EDIT: cards, forms, tables and component borders */
+  --site-link: #639e61;
+  /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #9e7e61;
+  /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: "Sofia Sans", sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: var(--site-font); /* EDIT: font for headings h1–h6 */
-  --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
-  --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
-  --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
+  --site-font: "Sofia Sans", sans-serif;
+  /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: var(--site-font);
+  /* EDIT: font for headings h1–h6 */
+  --site-base-size: 1rem;
+  /* EDIT: body text size; rem-based sizes depend on root font size */
+  --site-line-height: 1.6;
+  /* EDIT: body paragraph line spacing */
+  --site-h1-size: clamp(2rem, 4vw, 3rem);
+  /* EDIT: H1 heading size, responsive via clamp() */
   --site-h1-weight: 700;
-  --site-h2-size: clamp(1.75rem, 3vw, 2.5rem); /* EDIT: H2 heading size, responsive via clamp() */
+  --site-h2-size: clamp(1.75rem, 3vw, 2.5rem);
+  /* EDIT: H2 heading size, responsive via clamp() */
   --site-h2-weight: 600;
-  --site-h3-size: clamp(1.4rem, 2.5vw, 2rem); /* EDIT: H3 heading size, responsive via clamp() */
+  --site-h3-size: clamp(1.4rem, 2.5vw, 2rem);
+  /* EDIT: H3 heading size, responsive via clamp() */
   --site-h3-weight: 400;
-  --site-h4-size: 1.5rem; /* EDIT: H4 heading size */
-  --site-h4-weight: 400; 
-  --site-h5-size: 1.25rem; /* EDIT: H5 heading size */
+  --site-h4-size: 1.5rem;
+  /* EDIT: H4 heading size */
+  --site-h4-weight: 400;
+  --site-h5-size: 1.25rem;
+  /* EDIT: H5 heading size */
   --site-h5-weight: 400;
-  --site-h6-size: 1rem; /* EDIT: H6 heading size */
-  --site-h6-weight: 400;/* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
+  --site-h6-size: 1rem;
+  /* EDIT: H6 heading size */
+  --site-h6-weight: 400;
+  /* EDIT: heading boldness; 400 normal, 600 semibold, 700 bold */
 
   /* Layout and surfaces */
-  --site-radius: 0.5rem; /* EDIT: rounded corners on buttons, form fields, dropdowns and accordions */
-  --site-radius-lg: 0.85rem; /* EDIT: rounded corners on cards, modals and .site-radius-lg */
-  --site-control-padding-y: 0.55rem; /* EDIT: vertical padding inside buttons */
-  --site-control-padding-x: 1rem; /* EDIT: horizontal padding inside buttons */
-  --site-section-spacing: 4rem; /* EDIT: top/bottom padding on elements using .site-section */
-  --site-shadow: 0 0.2rem 0.75rem rgba(15, 23, 42, 0.08); /* EDIT: shadow for elements using .site-shadow */
-  --site-shadow-lg: 0 0.75rem 2rem rgba(15, 23, 42, 0.12); /* EDIT: larger shadow for elements using .site-shadow-lg */
-  --site-focus-ring: rgba(var(--site-primary-rgb), 0.25); /* EDIT: keyboard-focus glow on fields, pagination and controls */
+  --site-radius: 0.5rem;
+  /* EDIT: rounded corners on buttons, form fields, dropdowns and accordions */
+  --site-radius-lg: 0.85rem;
+  /* EDIT: rounded corners on cards, modals and .site-radius-lg */
+  --site-control-padding-y: 0.55rem;
+  /* EDIT: vertical padding inside buttons */
+  --site-control-padding-x: 1rem;
+  /* EDIT: horizontal padding inside buttons */
+  --site-section-spacing: 4rem;
+  /* EDIT: top/bottom padding on elements using .site-section */
+  --site-shadow: 0 0.2rem 0.75rem rgba(15, 23, 42, 0.08);
+  /* EDIT: shadow for elements using .site-shadow */
+  --site-shadow-lg: 0 0.75rem 2rem rgba(15, 23, 42, 0.12);
+  /* EDIT: larger shadow for elements using .site-shadow-lg */
+  --site-focus-ring: rgba(var(--site-primary-rgb), 0.25);
+  /* EDIT: keyboard-focus glow on fields, pagination and controls */
 
   /* Bootstrap core variables */
   --bs-primary: var(--site-primary);
@@ -91,7 +135,8 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --bs-danger: var(--site-danger);
   --bs-danger-rgb: var(--site-danger-rgb);
   --bs-body-bg: var(--site-body-bg);
-  --bs-body-bg-rgb: 255, 255, 255; /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
+  --bs-body-bg-rgb: 255, 255, 255;
+  /* EDIT HERE: RGB values MUST match --site-body-bg for Bootstrap opacity utilities */
   --bs-body-color: var(--site-text);
   --bs-border-color: var(--site-border);
   --bs-border-radius: var(--site-radius);
@@ -103,7 +148,8 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --bs-link-color: var(--site-link);
   --bs-link-hover-color: var(--site-link-hover);
   --bs-link-color-rgb: var(--site-primary-rgb);
-  --bs-link-hover-color-rgb: var(--site-primary-rgb); /* EDIT HERE if hover colour differs from primary: use matching RGB triplet */
+  --bs-link-hover-color-rgb: var(--site-primary-rgb);
+  /* EDIT HERE if hover colour differs from primary: use matching RGB triplet */
   --bs-focus-ring-color: var(--site-focus-ring);
 }
 
@@ -112,104 +158,191 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 /* Body: applies site font, size, line spacing, text and page background; edit --site-* settings in Section A. */
 html {
- height: 100%;
+  height: 100%;
 }
-body {
- font-family: var(--site-font);
- font-size: var(--site-base-size);
- line-height: var(--site-line-height);
- color: var(--site-text);
- background: var(--site-body-bg);
 
-display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
+body {
+  font-family: var(--site-font);
+  font-size: var(--site-base-size);
+  line-height: var(--site-line-height);
+  color: var(--site-text);
+  background: var(--site-body-bg);
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
 }
- 
+
 main {
-    flex: 1;
+  flex: 1;
 }
 
 
 #about {
-    flex: 1;
+  flex: 1;
 }
+
 /* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here). */
 h1 {
-    font-size: var(--site-h1-size);
-    font-weight: var(--site-h1-weight);
+  font-size: var(--site-h1-size);
+  font-weight: var(--site-h1-weight);
 }
 
 h2 {
-    font-size: var(--site-h2-size);
-    font-weight: var(--site-h2-weight);
+  font-size: var(--site-h2-size);
+  font-weight: var(--site-h2-weight);
 }
 
 h3 {
-    font-size: var(--site-h3-size);
-    font-weight: var(--site-h3-weight);
+  font-size: var(--site-h3-size);
+  font-weight: var(--site-h3-weight);
 }
 
 h4 {
-    font-size: var(--site-h4-size);
-    font-weight: var(--site-h4-weight);
+  font-size: var(--site-h4-size);
+  font-weight: var(--site-h4-weight);
 }
 
 h5 {
-    font-size: var(--site-h5-size);
-    font-weight: var(--site-h5-weight);
+  font-size: var(--site-h5-size);
+  font-weight: var(--site-h5-weight);
 }
 
 h6 {
-    font-size: var(--site-h6-size);
-    font-weight: var(--site-h6-weight);
+  font-size: var(--site-h6-size);
+  font-weight: var(--site-h6-weight);
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: var(--site-heading-font);
-    line-height: 1.2;
-    color: var(--site-heading);
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--site-heading-font);
+  line-height: 1.2;
+  color: var(--site-heading);
 }
 
 }
-h1, .h1 { font-size: var(--site-h1-size); }
-h2, .h2 { font-size: var(--site-h2-size); }
-h3, .h3 { font-size: var(--site-h3-size); }
-h4, .h4 { font-size: var(--site-h4-size); }
-h5, .h5 { font-size: var(--site-h5-size); }
-h6, .h6 { font-size: var(--site-h6-size); }
-small, .small { font-size: 0.875em; }
-.text-muted { color: var(--site-text-muted) !important; }
-a { color: var(--site-link); }
-a:hover { color: var(--site-link-hover); 
-    text-decoration: underline;
-    text-decoration-style: wavy;
-    text-decoration-color: var(--site-primary);
-    text-underline-offset: 5px;
-    text-decoration-thickness: 1px;
+
+h1,
+.h1 {
+  font-size: var(--site-h1-size);
 }
+
+h2,
+.h2 {
+  font-size: var(--site-h2-size);
+}
+
+h3,
+.h3 {
+  font-size: var(--site-h3-size);
+}
+
+h4,
+.h4 {
+  font-size: var(--site-h4-size);
+}
+
+h5,
+.h5 {
+  font-size: var(--site-h5-size);
+}
+
+h6,
+.h6 {
+  font-size: var(--site-h6-size);
+}
+
+small,
+.small {
+  font-size: 0.875em;
+}
+
+.text-muted {
+  color: var(--site-text-muted) !important;
+}
+
+a {
+  color: var(--site-link);
+}
+
+a:hover {
+  color: var(--site-link-hover);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--site-primary);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+
 /* Keyboard focus outline for links and buttons: uses primary brand colour; EDIT HERE for outline thickness/offset. */
 a:focus-visible,
 button:focus-visible,
-[role="button"]:focus-visible { outline: 2px solid var(--site-primary); outline-offset: 2px; }
+[role="button"]:focus-visible {
+  outline: 2px solid var(--site-primary);
+  outline-offset: 2px;
+}
 
 /* ========================================================================
    C. COLOR UTILITIES — Bootstrap 5.3 generates many of these at build time
    ======================================================================== */
-.text-primary { color: var(--site-primary) !important; }
-.text-secondary { color: var(--site-secondary) !important; }
-.text-primary-emphasis { color: var(--site-primary-hover) !important; }
-.bg-primary { background-color: rgba(var(--site-primary-rgb), var(--bs-bg-opacity, 1)) !important; }
-.bg-secondary { background-color: rgba(var(--site-secondary-rgb), var(--bs-bg-opacity, 1)) !important; }
-.bg-primary-subtle { background-color: rgba(var(--site-primary-rgb), 0.12) !important; }
-.bg-secondary-subtle { background-color: rgba(var(--site-secondary-rgb), 0.12) !important; }
-.border-primary { border-color: rgba(var(--site-primary-rgb), var(--bs-border-opacity, 1)) !important; }
-.border-secondary { border-color: rgba(var(--site-secondary-rgb), var(--bs-border-opacity, 1)) !important; }
-.link-primary { color: rgba(var(--site-primary-rgb), var(--bs-link-opacity, 1)) !important; }
-.link-primary:hover, .link-primary:focus { color: var(--site-primary-hover) !important; }
-.link-secondary { color: rgba(var(--site-secondary-rgb), var(--bs-link-opacity, 1)) !important; }
-.link-secondary:hover, .link-secondary:focus { color: var(--site-secondary-hover) !important; }
+.text-primary {
+  color: var(--site-primary) !important;
+}
+
+.text-secondary {
+  color: var(--site-secondary) !important;
+}
+
+.text-primary-emphasis {
+  color: var(--site-primary-hover) !important;
+}
+
+.bg-primary {
+  background-color: rgba(var(--site-primary-rgb), var(--bs-bg-opacity, 1)) !important;
+}
+
+.bg-secondary {
+  background-color: rgba(var(--site-secondary-rgb), var(--bs-bg-opacity, 1)) !important;
+}
+
+.bg-primary-subtle {
+  background-color: rgba(var(--site-primary-rgb), 0.12) !important;
+}
+
+.bg-secondary-subtle {
+  background-color: rgba(var(--site-secondary-rgb), 0.12) !important;
+}
+
+.border-primary {
+  border-color: rgba(var(--site-primary-rgb), var(--bs-border-opacity, 1)) !important;
+}
+
+.border-secondary {
+  border-color: rgba(var(--site-secondary-rgb), var(--bs-border-opacity, 1)) !important;
+}
+
+.link-primary {
+  color: rgba(var(--site-primary-rgb), var(--bs-link-opacity, 1)) !important;
+}
+
+.link-primary:hover,
+.link-primary:focus {
+  color: var(--site-primary-hover) !important;
+}
+
+.link-secondary {
+  color: rgba(var(--site-secondary-rgb), var(--bs-link-opacity, 1)) !important;
+}
+
+.link-secondary:hover,
+.link-secondary:focus {
+  color: var(--site-secondary-hover) !important;
+}
 
 /* ========================================================================
    D. BUTTONS — includes hover, active, disabled, and outline variants
@@ -221,39 +354,42 @@ button:focus-visible,
   --bs-btn-padding-x: var(--site-control-padding-x);
   --bs-btn-font-weight: 600;
 }
+
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 
 .btn-primary {
-    --bs-btn-color: var(--site-secondary);
-    --bs-btn-bg: transparent;
-    --bs-btn-border-color: transparent;
+  --bs-btn-color: var(--site-secondary);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: transparent;
 
-    --bs-btn-hover-color:var(--site-secondary);
-    --bs-btn-hover-bg: transparent;
-    --bs-btn-hover-border-color: transparent;
-    --bs-btn-active-color:var(--site-secondary);
-    --bs-btn-active-bg: transparent;
-    --bs-btn-active-border-color: transparent;
+  --bs-btn-hover-color: var(--site-secondary);
+  --bs-btn-hover-bg: transparent;
+  --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-color: var(--site-secondary);
+  --bs-btn-active-bg: transparent;
+  --bs-btn-active-border-color: transparent;
 
-    --bs-btn-disabled-bg: transparent;
-    --bs-btn-disabled-border-color: transparent;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: transparent;
 
-    --bs-btn-focus-shadow-rgb: 0, 0, 0;
-    border: none;
-    box-shadow: none;
+  --bs-btn-focus-shadow-rgb: 0, 0, 0;
+  border: none;
+  box-shadow: none;
 
-    text-decoration: underline;
-    text-decoration-style: wavy;
-    text-decoration-color: var(--site-primary);
-    text-underline-offset: 5px;
-    text-decoration-thickness: 1px;
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--site-primary);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
 
 }
-    .btn-primary:hover {
-    text-decoration: none;
+
+.btn-primary:hover {
+  text-decoration: none;
 
 
-  }
+}
+
 /* Outlined primary button: outlines, hover fill, active and disabled states; uses brand values. EDIT HERE: #fff label contrast. */
 .btn-outline-primary {
   --bs-btn-color: var(--site-primary);
@@ -269,6 +405,7 @@ button:focus-visible,
   --bs-btn-disabled-bg: transparent;
   --bs-btn-disabled-border-color: var(--site-primary);
 }
+
 /* Filled secondary button: background/borders and interactive states; uses Section A. EDIT HERE: #fff label contrast. */
 .btn-secondary {
   --bs-btn-color: var(--site-secondary);
@@ -284,6 +421,7 @@ button:focus-visible,
   --bs-btn-disabled-bg: var(--site-secondary);
   --bs-btn-disabled-border-color: var(--site-secondary);
 }
+
 /* Outlined secondary button: outlined, hover, selected and disabled; uses Section A. EDIT HERE: #fff label contrast. */
 .btn-outline-secondary {
   --bs-btn-color: var(--site-secondary);
@@ -303,108 +441,125 @@ button:focus-visible,
    E. FORMS
    ======================================================================== */
 /* Text inputs and select menus: border, corner radius, surface and text; Section A. */
-.form-control, .form-select {
+.form-control,
+.form-select {
   border-color: var(--site-border);
   border-radius: var(--site-radius);
   background-color: var(--site-surface);
   color: var(--site-text);
 }
+
 /* Inputs when focused: primary border and focus-ring glow; EDIT HERE 0.25rem for ring width. */
-.form-control:focus, .form-select:focus {
+.form-control:focus,
+.form-select:focus {
   border-color: var(--site-primary);
   box-shadow: 0 0 0 0.25rem var(--site-focus-ring);
 }
+
 /* Checked radio buttons and checkboxes: primary fill and border. */
 .form-check-input:checked {
   background-color: var(--site-primary);
   border-color: var(--site-primary);
 }
+
 /* Checkbox/radio keyboard focus glow: primary colour and focus ring. */
 .form-check-input:focus {
   border-color: var(--site-primary);
   box-shadow: 0 0 0 0.25rem var(--site-focus-ring);
 }
-.form-range::-webkit-slider-thumb { background-color: var(--site-primary); }
-.form-range::-moz-range-thumb { background-color: var(--site-primary); }
-.form-range:focus::-webkit-slider-thumb { box-shadow: 0 0 0 0.25rem var(--site-focus-ring); }
-.form-label { font-weight: 600; }
+
+.form-range::-webkit-slider-thumb {
+  background-color: var(--site-primary);
+}
+
+.form-range::-moz-range-thumb {
+  background-color: var(--site-primary);
+}
+
+.form-range:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 0.25rem var(--site-focus-ring);
+}
+
+.form-label {
+  font-weight: 600;
+}
 
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
 
 .navbar {
-    --bs-navbar-brand-color: #ffffff;
-    --bs-navbar-color: #ffffff;
-    --bs-navbar-hover-color: #f8d7ff;
-    --bs-navbar-active-color: #ffd6ff;
+  --bs-navbar-brand-color: #ffffff;
+  --bs-navbar-color: #ffffff;
+  --bs-navbar-hover-color: #f8d7ff;
+  --bs-navbar-active-color: #ffd6ff;
 
-    border-bottom: 0.5px solid #9c619e;
+  border-bottom: 0.5px solid #9c619e;
 }
 
 .navbar-brand {
-    font-weight: 700;
-    color: #9c619e !important;
+  font-weight: 700;
+  color: #9c619e !important;
 }
 
 /* Light navbar links: normal, hover and active colours */
 .navbar-light,
 .navbar[data-bs-theme="light"] {
-    --bs-navbar-color: #9c619e;
-    --bs-navbar-hover-color: #639e61;
-    --bs-navbar-active-color: #639e61;
+  --bs-navbar-color: #9c619e;
+  --bs-navbar-hover-color: #639e61;
+  --bs-navbar-active-color: #639e61;
 }
 
 /* Navbar links */
 .navbar .nav-link {
-    position: relative;
-    color: #9c619e !important;
+  position: relative;
+  color: #9c619e !important;
 }
 
 /* Hover state */
 .navbar .nav-link:hover,
 .navbar .nav-link:focus {
-    color: #639e61 !important;
+  color: #639e61 !important;
 }
 
 /* Active page */
 .navbar .nav-link.active {
-    color: #639e61 !important;
-    text-decoration: underline;
-    text-decoration-style: wavy;
-    text-decoration-color: var(--site-primary);
-    text-underline-offset: 5px;
-    text-decoration-thickness: 1px;
+  color: #639e61 !important;
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--site-primary);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
 
-        font-weight: 600;
-    position: relative;
+  font-weight: 600;
+  position: relative;
 }
 
 
 
 /* Pill navigation */
 .nav-pills {
-    --bs-nav-pills-border-radius: var(--site-radius);
+  --bs-nav-pills-border-radius: var(--site-radius);
 }
 
 .nav-pills .nav-link.active,
-.nav-pills .show > .nav-link {
-    background-color: var(--site-primary);
+.nav-pills .show>.nav-link {
+  background-color: var(--site-primary);
 }
 
 /* Tabs */
 .nav-tabs .nav-link.active {
-    color: var(--site-primary);
+  color: var(--site-primary);
 }
 
 /* Dropdown menus */
 .dropdown-menu {
-    --bs-dropdown-border-radius: var(--site-radius);
-    --bs-dropdown-border-color: var(--site-border);
-    --bs-dropdown-link-hover-bg: var(--site-surface-muted);
-    --bs-dropdown-link-active-bg: var(--site-primary);
-    --bs-dropdown-link-active-color: #bc1fc2;
-    --bs-dropdown-link-hover-color: var(--site-text);
+  --bs-dropdown-border-radius: var(--site-radius);
+  --bs-dropdown-border-color: var(--site-border);
+  --bs-dropdown-link-hover-bg: var(--site-surface-muted);
+  --bs-dropdown-link-active-bg: var(--site-primary);
+  --bs-dropdown-link-active-color: #bc1fc2;
+  --bs-dropdown-link-hover-color: var(--site-text);
 }
 
 /* ========================================================================
@@ -416,7 +571,11 @@ button:focus-visible,
   --bs-card-border-color: var(--site-border);
   --bs-card-border-radius: var(--site-radius-lg);
 }
-.card-header { background-color: var(--site-surface-muted); }
+
+.card-header {
+  background-color: var(--site-surface-muted);
+}
+
 /* Accordion panels: surfaces/borders and expanded/focus states; EDIT HERE (0.1): expanded panel tint opacity. */
 .accordion {
   --bs-accordion-bg: var(--site-surface);
@@ -427,12 +586,14 @@ button:focus-visible,
   --bs-accordion-active-bg: rgba(var(--site-primary-rgb), 0.1);
   --bs-accordion-active-color: var(--site-primary-hover);
 }
+
 /* Modal dialog surface, border and large corner radius. */
 .modal-content {
   --bs-modal-bg: var(--site-surface);
   --bs-modal-border-radius: var(--site-radius-lg);
   --bs-modal-border-color: var(--site-border);
 }
+
 /* List groups: border and selected item primary highlight. */
 .list-group {
   --bs-list-group-border-color: var(--site-border);
@@ -448,6 +609,7 @@ button:focus-visible,
   --bs-table-color: var(--site-text);
   --bs-table-border-color: var(--site-border);
 }
+
 /* Primary-tinted tables: EDIT HERE (0.12–0.22): background, stripe, hover and active tint strengths. */
 .table-primary {
   --bs-table-bg: rgba(var(--site-primary-rgb), 0.12);
@@ -457,6 +619,7 @@ button:focus-visible,
   --bs-table-hover-bg: rgba(var(--site-primary-rgb), 0.2);
   --bs-table-active-bg: rgba(var(--site-primary-rgb), 0.22);
 }
+
 /* Pagination controls: link, hover, focus and active colours. */
 .pagination {
   --bs-pagination-color: var(--site-primary);
@@ -466,9 +629,19 @@ button:focus-visible,
   --bs-pagination-active-bg: var(--site-primary);
   --bs-pagination-active-border-color: var(--site-primary);
 }
-.progress { --bs-progress-bg: var(--site-surface-muted); }
-.progress-bar { background-color: var(--site-primary); }
-.badge { font-weight: 600; }
+
+.progress {
+  --bs-progress-bg: var(--site-surface-muted);
+}
+
+.progress-bar {
+  background-color: var(--site-primary);
+}
+
+.badge {
+  font-weight: 600;
+}
+
 /* Primary alert box: EDIT HERE (0.1 and 0.25): tint and border opacity. */
 .alert-primary {
   --bs-alert-color: var(--site-primary-hover);
@@ -480,163 +653,180 @@ button:focus-visible,
 /* ========================================================================
    I. OPTIONAL REUSABLE SITE CLASSES
    ======================================================================== */
-.site-section { padding-block: var(--site-section-spacing); }
-.site-surface { background-color: var(--site-surface-muted); }
-.site-shadow { box-shadow: var(--site-shadow); }
-.site-shadow-lg { box-shadow: var(--site-shadow-lg); }
-.site-radius-lg { border-radius: var(--site-radius-lg); }
+.site-section {
+  padding-block: var(--site-section-spacing);
+}
+
+.site-surface {
+  background-color: var(--site-surface-muted);
+}
+
+.site-shadow {
+  box-shadow: var(--site-shadow);
+}
+
+.site-shadow-lg {
+  box-shadow: var(--site-shadow-lg);
+}
+
+.site-radius-lg {
+  border-radius: var(--site-radius-lg);
+}
+
 /* Optional footer style: background, muted text and top border. */
 .site-footer {
-    background-color: var(--site-surface-muted);
-    color: var(--site-text-muted);
-    border-top: 1px solid var(--site-border);
-    text-align: center;
-    padding: 1rem 0;
-    font-size: 0.75rem;
-    MArgin-top: auto;
+  background-color: var(--site-surface-muted);
+  color: var(--site-text-muted);
+  border-top: 1px solid var(--site-border);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.75rem;
+  MArgin-top: auto;
 }
+
 /* ========================================================================
    J. ACCESSIBILITY AND MOTION
    ======================================================================== */
 /* Accessibility: minimizes animations for users who request reduced motion; normally leave unchanged. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
 }
+
 /* ========================================================================
-   K. IMAGES, VISUAL ELEMENTS, ALIGNMENT
+   K. IMAGES AND VISUAL ELEMENTS
    ======================================================================== */
 
 .image-box {
-  mask: 
-    radial-gradient(17.16px at 50% calc(100% + 4.5px),#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
-    radial-gradient(17.16px at 50% -4.5px,#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
-    color: var(--site-primary);
-  }
-  .mask { 
-    radial-gradient(17.16px at 50% calc(100% + 4.5px),#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
-    radial-gradient(17.16px at 50% -4.5px,#0000 calc(99% - 3px),#000 calc(101% - 3px) 99%,#0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
+  mask:
+    radial-gradient(17.16px at 50% calc(100% + 4.5px), #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
+    radial-gradient(17.16px at 50% -4.5px, #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
+  color: var(--site-primary);
+}
+
+.mask {
+  radial-gradient(17.16px at 50% calc(100% + 4.5px), #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) calc(50% - 30px) calc(50% - 9px + .5px)/60px 18px repeat-x,
+  radial-gradient(17.16px at 50% -4.5px, #0000 calc(99% - 3px), #000 calc(101% - 3px) 99%, #0000 101%) 50% calc(50% + 9px)/60px 18px repeat-x;
 }
 
 .about-heading {
-    text-decoration: underline;
-    text-decoration-style: wavy;
-    text-decoration-color: var(--site-primary);
-    text-underline-offset: 5px;
-    text-decoration-thickness: 1px;
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--site-primary);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
 }
 
 #education {
 
-    padding-bottom: 20px;
-    margin-bottom: 30px;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
 }
 
 .education-entry {
- display: flex;
- align-items: flex-start;
- justify-content: center;
- gap: 30px;
- max-width: 850px;
- margin: 0 auto 30px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  max-width: 850px;
+  margin: 0 auto 30px;
 }
 
 #education .school-logo {
- width: 200px;
- height: auto;
- flex-shrink: 0;
- object-fit: contain;
+  width: 200px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 #education .school-logo[src*="McGill"] {
-    transform: translateY(-40px);
+  transform: translateY(-40px);
 }
 
 .education-text {
- flex: 1;
- text-align: left;
+  flex: 1;
+  text-align: left;
 }
 
 .education-text h3 {
- margin-top: 0;
+  margin-top: 0;
 }
 
-@media (max-width: 576px) {
- .education-entry {
-  flex-direction: column;
-  align-items: center;
- }
- .education-text {
-  width: 100%;
- }
-}
+  .education-text {
+    width: 100%;
+  }
 
 #skills {
- text-align: center;
+  text-align: center;
 }
 
 #experience {
- text-align: center;
+  text-align: center;
 }
 
 #experience-2 {
- text-align: center;
+  text-align: center;
 }
 
 #skills .row {
-    max-width: 1000px;
-    margin-left: auto;
-    margin-right: auto;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 #skills .col {
-    text-align: left;
-    padding: 0 25px;
+  text-align: left;
+  padding: 0 25px;
 }
 
 .project-entry {
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    gap: 30px;
-    max-width: 950px;
-    margin: 0 auto 30px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  max-width: 950px;
+  margin: 0 auto 30px;
 }
 
-#projects .project-entry + .project-entry {
-    margin-top: 50px;
+#projects .project-entry+.project-entry {
+  margin-top: 50px;
 }
 
 #projects .projectimg {
- width: 300px;
- height: auto;
- flex-shrink: 0;
- object-fit: contain;
+  width: 300px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .project-text {
- flex: 1;
- text-align: left;
+  flex: 1;
+  text-align: left;
 }
 
 .project-text h3 {
- margin-top: 0;
+  margin-top: 0;
 }
 
 
 #carouselExampleDark {
-    width: 500px;
-    flex-shrink: 0;
+  width: 500px;
+  flex-shrink: 0;
 }
 
 #carouselExampleDark img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 }
+
+/* WAVY BORDERS */
 
 .wavy-image {
   position: relative;
@@ -659,4 +849,9 @@ button:focus-visible,
   height: 100%;
   overflow: visible;
   pointer-events: none;
+}
+
+/* MOBILE STYLES */
+@media (max-width: 768px) {
+
 }
